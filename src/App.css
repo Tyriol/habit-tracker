@@ -1,0 +1,25 @@
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.container {
+  height: 100dvh;
+  width: 100dvw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.add-habit-btn {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  border: none;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 50%
+}
