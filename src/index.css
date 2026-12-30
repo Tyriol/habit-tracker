@@ -1,12 +1,2 @@
-:root {
-  --bg-primary: #dadada;
-  --bg-secondary: #333333;
-  --text-primary: #3f3f3f;
-  --text-secondary: #dcdcdc;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+:root { font-family: 'Trebuchet MS', sans-serif; color: #242d29; background: #f3f5ef; --ink: #242d29; --surface: #f8faf6; --muted: #737d75; --border: #d4dbd2; --accent: #c76b4c; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
